@@ -1,0 +1,27 @@
+# ==============================================================================
+# BLOKIR DATA MENTAH, DATA PASIEN/MORTALITAS, & CHECKPOINT BINER (ETIK FKM UI)
+# ==============================================================================
+data/raw/
+data/processed/
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+
+# Blokir seluruh CSV kecuali data sintetis contoh
+*.csv
+!data/synthetic_example_dki.csv
+
+# Blokir output berat (PNG/PDF/Log) agar repo tetap ringan
+output/BAB_5/
+output/BIAS_CORRECTION/
+*.png
+*.pdf
+*.log
+
+# File sistem OS & R
+.DS_Store
+Thumbs.db
+.Renviron
