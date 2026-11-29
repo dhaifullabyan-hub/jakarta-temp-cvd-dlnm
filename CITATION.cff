@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or workflow, please cite the accompanying thesis."
+type: software
+title: "Reproducible R Pipeline: Short-Term Association Between Daily Ambient Temperature and Cardiovascular Disease Mortality in DKI Jakarta (2014-2025)"
+authors:
+  - family-names: "Ar Rasyid"
+    given-names: "Dhaifullah Abyan Fadhil"
+    affiliation: "Faculty of Public Health, Universitas Indonesia"
+date-released: 2026-11-30
+license: MIT
+keywords:
+  - distributed lag non-linear models
+  - DLNM
+  - ambient temperature
+  - cardiovascular mortality
+  - tropical urban climate
+  - Jakarta
